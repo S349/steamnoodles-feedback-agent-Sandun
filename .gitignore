@@ -1,0 +1,20 @@
+# Byte-compiled / optimized / DLL files 
+__pycache__/ 
+*.py[cod] 
+*$py.class 
+ 
+# Virtual environment 
+venv/ 
+env/ 
+ENV/ 
+ 
+# IDE files (examples) 
+.vscode/ 
+.idea/ 
+ 
+# OS generated files (examples) 
+.DS_Store 
+Thumbs.db 
+ 
+# Your secret environment file 
+.env 
